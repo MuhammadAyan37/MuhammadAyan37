@@ -14,7 +14,7 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| [tinystars-reception-tv](https://github.com/MuhammadAyan37/tinystars-reception-tv) · [live](https://muhammadayan37.github.io/tinystars-reception-tv/) | Reception TV display for a daycare: a 6-slide loop with live clock, local weather, daily menu, a children's story of the day and an educator of the day | HTML, CSS, JavaScript |
+| [tinystars-reception-tv](https://github.com/MuhammadAyan37/tinystars-reception-tv) · [live](https://muhammadayan37.github.io/tinystars-reception-tv/) | Reception TV display for a daycare: a 7-slide loop with live clock, local weather, daily menu with food photos, a children's story of the day, daily photos and clips from Google Drive, and an educator of the day | HTML, CSS, JavaScript, Google Apps Script |
 | [tinystars-daily-reels](https://github.com/MuhammadAyan37/tinystars-daily-reels) | Turns a day's daycare phone clips into a cinematic 25-second vertical reel, with every face blurred | Python, OpenCV, FFmpeg |
 | [tinystars-halloween-reel](https://github.com/MuhammadAyan37/tinystars-halloween-reel) | Beat-synced Halloween costume-parade reel with automatic face blurring, vertical video and social posts | Python, OpenCV, FFmpeg |
 
