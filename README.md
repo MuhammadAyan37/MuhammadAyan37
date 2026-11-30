@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Muhammad Ayan 👋</h1>
 
 <p align="center">
-  <b>Full-stack developer building web apps, websites and tools with AI.</b>
+<b>Full-stack developer building web apps, websites and tools with AI.</b>
 </p>
 
 ---
@@ -10,9 +10,20 @@
 
 - **AI-powered tools** — apps and automations built on AI models, taken from idea to a working product.
 
+### 📂 Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [tinystars-reception-tv](https://github.com/MuhammadAyan37/tinystars-reception-tv) · [live](https://muhammadayan37.github.io/tinystars-reception-tv/) | Reception TV display for a daycare: a 5-slide loop with live clock, local weather, daily menu, classroom photos and upcoming dates | HTML, CSS, JavaScript |
+| [tinystars-daily-reels](https://github.com/MuhammadAyan37/tinystars-daily-reels) | Turns a day's daycare phone clips into a cinematic 25-second vertical reel, with every face blurred | Python, OpenCV, FFmpeg |
+| [tinystars-halloween-reel](https://github.com/MuhammadAyan37/tinystars-halloween-reel) | Beat-synced Halloween costume-parade reel with automatic face blurring, vertical video and social posts | Python, OpenCV, FFmpeg |
+
 ### 🧰 Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 🔧 Tools I use
 
