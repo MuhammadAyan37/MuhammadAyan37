@@ -14,6 +14,7 @@
 
 | Project | What it does | Built with |
 |---|---|---|
+| [tinystars-christmas-eve-vote](https://github.com/MuhammadAyan37/tinystars-christmas-eve-vote) | Christmas Eve vote for daycare families: parents type their child's name and choose a half day or a full day; answers land in a Google Sheet with live totals, built to take hundreds of answers | HTML, CSS, JavaScript, Google Apps Script |
 | [tinystars-reimbursements](https://github.com/MuhammadAyan37/tinystars-reimbursements) | Turns receipt photos and PDFs into a daycare's Expense Reimbursement Form: Google Drive reads each receipt, the app fills one row per receipt in upload order, then prints it or saves it as a PDF | HTML, CSS, JavaScript, Google Apps Script |
 | [tinystars-reception-tv](https://github.com/MuhammadAyan37/tinystars-reception-tv) · [live](https://muhammadayan37.github.io/tinystars-reception-tv/) | Reception TV display for a daycare: a 7-slide loop with live clock, local weather, daily menu with food photos, a children's story of the day, daily photos and clips from Google Drive, and an educator of the day | HTML, CSS, JavaScript, Google Apps Script |
 | [tinystars-daily-reels](https://github.com/MuhammadAyan37/tinystars-daily-reels) | Turns a day's daycare phone clips into a cinematic 25-second vertical reel, with every face blurred | Python, OpenCV, FFmpeg |
